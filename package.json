@@ -31,7 +31,7 @@
     "axe-core": "^4.14.1",
     "esbuild": "^0.28.2",
     "lucide-static": "^1.77.0",
-    "playwright": "^1.65.1"
+    "playwright": "^1.65.2"
   },
   "files": [
     "src",
